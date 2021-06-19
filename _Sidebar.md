@@ -1,6 +1,6 @@
 # Overview
 ### [What is ECS](What-is-ecs)
-### [Getting Started](Getting-Started)
+### [Installation](Getting-Started)
 
 # Elements
 ### [Entities](entities)
