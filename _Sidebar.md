@@ -1,5 +1,5 @@
 # Overview
-### [Getting Started](getting_started)
+### [Getting Started](Getting-Started)
 
 # Elements
 ### [Entities](entities)
