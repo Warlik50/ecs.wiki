@@ -1,5 +1,5 @@
 # Overview
-### [Getting Started](getting started)	 
+### [Getting Started](Getting Started)
 
 # ECS
 ### [Entities](entities)
