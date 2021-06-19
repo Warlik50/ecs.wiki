@@ -6,8 +6,8 @@
  [Features](Features)	
 
 # ECS
- [Entities](entities)
+### [Entities](entities)
 
- [Components](components)
+### [Components](components)
 
- [Systems](systems)
+### [Systems](systems)
