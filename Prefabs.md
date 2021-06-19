@@ -1,1 +1,1 @@
-Prefabs
+Prefabs are preconstructed entities that can be initialized with components attached.
