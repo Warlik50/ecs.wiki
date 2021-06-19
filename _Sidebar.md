@@ -1,5 +1,5 @@
 # Overview
-### [Quick start](home)	 
+### [Quick start](components)	 
 
  [Thing](Examples)
 
