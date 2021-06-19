@@ -1,9 +1,5 @@
 # Overview
-### [Quick start](components)	 
-
- [Thing](Examples)
-
- [Features](Features)	
+### [Getting Started](getting started)	 
 
 # ECS
 ### [Entities](entities)
