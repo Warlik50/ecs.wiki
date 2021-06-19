@@ -1,7 +1,7 @@
 # Overview
 ### [Getting Started](getting_started)
 
-# ECS
+# Elements
 ### [Entities](entities)
 
 ### [Components](components)
