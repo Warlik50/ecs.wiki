@@ -5,5 +5,7 @@
 
  [Features](Features)	
 
-# Test Design	
- [Interfaces](Interfaces)
+# ECS
+ [Entities](entities)
+ [Components](components)
+ [Systems](systems)
